@@ -26,10 +26,10 @@
 \section*{Education}
 
 \textbf{The University of Chicago} \hfill \emph{Chicago, IL} \\
-Bachelor of Science in Physics and Computer Science (GPA: 3.94/4.00) \hfill \emph{Expected June 2028} \\
+Bachelor of Science in Physics and Computer Science (\textbf{GPA: 3.92/4.00}) \hfill \emph{Expected June 2028} \\
 Relevant Coursework: DSA (DPV), Differential Equations, Systems Programming, Quantum Mechanics I-II (Griffiths) \\
-Awards: Robert Maynard Hutchins Scholar, Dean’s List 2024-2026, U.S. Presidential Scholar Semi-Finalist \\
-Activities: Student Tour Guide, Kappa Theta Pi (Technology Fraternity), PULSE-A, Chamber Orchestra, SPS
+Awards: Robert Maynard Hutchins Scholar, Jeff Metcalf Grant, Dean’s List 2024-2026, U.S. Presidential Scholar\\
+Activities: Student Tour Guide, Kappa Theta Pi (\textbf{Vice President}), PULSE-A (\textbf{Controls Lead}), Chamber Orchestra
 
 \vspace{2pt}
 
@@ -37,12 +37,19 @@ Activities: Student Tour Guide, Kappa Theta Pi (Technology Fraternity), PULSE-A,
 
 \textbf{NASA Goddard Space Flight Center - Energetic Particle Laboratory} \hfill \emph{Greenbelt, MD} \\ \emph{Student Researcher Intern}\hfill \emph{June 2026 - August 2026}
 \begin{itemize}
-\item Simulate single and double-scatter neutron spectrometers using GEANT-4 to model the effects of scintillator quenching and SiPM quantum efficiency on detector energy resolution. 
-\item Develop a custom unfolding pipeline using rooUnfold to execute both regularized (iterative bayesian unfolding) and un-regularized (matrix inversion) unfolding methods to recover double-scatter energy spectra of energies through 100 MeV. 
+\item Simulate single and double-scatter neutron spectrometers using C++ to model the effects of scintillator quenching and SiPM quantum efficiency on detector energy resolution. 
+\item Develop a custom unfolding pipeline using rooUnfold to execute both regularized (iterative bayesian unfolding) and un-regularized (matrix inversion) unfolding methods to statistically correct for detector-induced errors. 
+\end{itemize}
+
+\textbf{RNO-G Collaboration - UChicago Vieregg Lab} \hfill \emph{Chicago, IL} \\
+\emph{Undergraduate Researcher} \hfill \emph{August 2026 – Present}
+\begin{itemize}
+\item{Develop and test next-generation digital waveform sampling board for the Radio Neutrino Observatory in Greenland using Quartus, Cadence, and simulation tools in a laboratory setting.}
+\item{Write VDHL to control and benchmark a custom analog ASIC at GHz sampling speeds, characterizing sampling resolution, power draw, data throughput, and deadtime.}
 \end{itemize}
 
 \textbf{Kavli Institute for Cosmological Physics - UChicago Vieregg Lab} \hfill \emph{Chicago, IL} \\
-\emph{Undergraduate Researcher} \hfill \emph{January 2025 – Present}
+\emph{Undergraduate Researcher} \hfill \emph{January 2025 – June 2026}
 \begin{itemize}
 \item Engineer custom firmware for radar sensors, integrating control via a Teensy microcontroller and Python automation scripts, validating the performance of radar sensors and creating faster testing workflows while achieving 1mm accuracy.
 \item Design end-to-end custom PCB hardware, creating a KiCad-based breakout board for a precision distance sensor, selecting components, building full schematics, and running electrical simulations and design checks.
@@ -55,12 +62,6 @@ Activities: Student Tour Guide, Kappa Theta Pi (Technology Fraternity), PULSE-A,
 \item Benchmark, test, and deploy a MEMS Fine Steering Mirror (FSM) with custom C++ firmware to $\sim$3\% error from documented benchmarks while in an ESD and cleanroom setting.
 \end{itemize}
 
-%\textbf{Connections for Abused Women and their Children} \hfill Chicago, IL \\
-%Software Developer \hfill August 2025 – December 2025
-%\begin{itemize}
-%\item Re-designed JS/Flask website of local non-profit organization for clarity %and data privacy, with over 200,000 total impressions.
-%\end{itemize}
-
 \section*{Selected Presentations and Publications}
 \begin{itemize}[leftmargin=1.5em]
     \item \textbf{Tebow, C.},  De Nolfo, G., Pudajas, R., \& Mitchell, J.G. (2026). "Evaluating the Effectiveness of Single-Scatter Neutron Spectrometers and the nDURE Instrument for Detecting High Energy Albedo Neutrons" \textit{2026 NASA Goddard Student Research Symposium}
@@ -71,20 +72,21 @@ Activities: Student Tour Guide, Kappa Theta Pi (Technology Fraternity), PULSE-A,
 \textbf{Drawn Circuit Identifier}:
 \href{https://github.com/ctebow/breadMaker-backend}{github.com/ctebow/breadMaker-backend} \hfill \emph{June 2025}
 \begin{itemize}
+\item Designed computer vision pipeline to detect hand-drawn circuit elements for import into circuit design software.
 \item Fine-tuned Ultralytic's YOLOv8 on 10,000+ images with augmentation using PyTorch and OpenCV for automatic hand-drawn circuit element uploads, streamlining the process to be 2x faster.
-\item Trained CNN over multiple epochs using a local GPU and manually bounded classes, with validation on a 300-image test set achieving an 85\% mAP@50 with $>$80\% confidence across 30+ circuit classes.
+\item Trained on a local GPU, with 300 validation images achieving an 85\% mAP@50 with $>$80\% confidence.
 \end{itemize}
 
-\textbf{Retrieval-Augmented Generation Pipeline}:
-\href{https://github.com/ctebow/Local-RAG-with-Gemini}{github.com/ctebow/Local-RAG-with-Gemini} \hfill \emph{August 2025}
-\begin{itemize}
-\item Engineered a retrieval-augmented generation pipeline using vector embeddings with chunking and top-k search, enabling for automatic context generation when prompting an LLM.
-\item Optimized for constrained local hardware to support 2,000+ token responses within a 4,000-token context window, allowing for $<$20 second response times and saving 15 seconds per LLM prompt.
-\end{itemize}
+%\textbf{Retrieval-Augmented Generation Pipeline}:
+%\href{https://github.com/ctebow/Local-RAG-with-Gemini}{github.com/ctebow/Local-RAG-with-Gemini} \hfill \emph{August 2025}
+%\begin{itemize}
+%\item Engineered a retrieval-augmented generation pipeline using vector embeddings with chunking and top-k search, enabling for automatic context generation when prompting an LLM.
+%\item Optimized for constrained local hardware to support 2,000+ token responses within a 4,000-token context window, allowing for $<$20 second response times and saving 15 seconds per LLM prompt.
+%\end{itemize}
 
 \section*{Skills}
 
-Programming Languages: Python, C, C++, Assembly \\
+Programming Languages: Python, C (proficient), C++ (beginner), Assembly (beginner) \\
 Scientific Libraries: NumPy, SciPy, GEANT-4, ROOT, rooUnfold, OpenCV, MatPlotLib, PyTorch, \\
 Developer Tools: Valgrind, GDB, Criterion, Firmware Development (Teensy, Arduino)
 
